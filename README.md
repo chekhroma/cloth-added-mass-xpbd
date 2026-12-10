@@ -18,15 +18,17 @@ which is inserted into an existing XPBD solver by setting particle mass to $(w+\
 
 ```text
 airledger_model/     3D quasi-vortex-lattice potential-flow & hanging-sheet Ritz eigenproblem
-xpbd/                GPU (NVIDIA Warp) XPBD solver and float64 linearisation modules
+xpbd/                GPU (NVIDIA Warp) XPBD solver, float64 linearisation & camera observation operator
+video/               Visual Vibrometry Lucas-Kanade extraction, ROI/quality rules, centroid & SSI-COV
 scripts/
   compute_size_rule.py         Reproduces all 13 geometries x 3 weights (Fig. 1b, Table S1)
   check_panel_convergence.py   Vortex-lattice (225..2500 rings) & Ritz convergence (Table S2)
   run_xpbd_settings.py         Swinging frequency at four game quality presets (Table 3)
   run_mocap_replay.py          XPBD replay of the 64 Coltraro et al. (2025) mocap recordings
   summarize_mocap.py           Reproduces Table 1 and shaking/twisting statistics from results/
+  analyze_video_fabrics.py     Reproduces Section 5.3, Fig. 4 and Table 2 from per-fabric CSV tables
   check_timing.py              GPU frame-time and active unilateral edge diagnostic (Sect. 5.4)
-results/             Stored JSON outputs behind all paper tables and figures
+results/             Stored JSON outputs and per-fabric CSV tables behind all paper tables and figures
 ```
 
 ## Quick Verification (CPU only)
@@ -34,6 +36,7 @@ results/             Stored JSON outputs behind all paper tables and figures
 ```bash
 pip install -r requirements.txt
 python scripts/summarize_mocap.py
+python scripts/analyze_video_fabrics.py
 python scripts/compute_size_rule.py
 python scripts/check_panel_convergence.py
 ```

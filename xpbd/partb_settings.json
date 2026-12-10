@@ -1,0 +1,59 @@
+{
+  "version": "1.1.0",
+  "sheet": {
+    "W": 1.118,
+    "L_grid": [0.743, 0.781, 0.819],
+    "L_primary": 0.781,
+    "c_primary": 0.02,
+    "pattern": "alternate",
+    "hinge_weights": "isotropic",
+    "bend_model": "dihedral",
+    "tension_only": true
+  },
+  "kappa_ref": {
+    "label": "ref",
+    "dt": 0.016666666666666666,
+    "substeps": 8,
+    "iterations": 16,
+    "edge": 0.025
+  },
+  "presets": {
+    "P-mobile": { "dt": 0.03333333333333333, "substeps": 1, "iterations": 2, "edge": 0.05 },
+    "P-console": { "dt": 0.016666666666666666, "substeps": 1, "iterations": 4, "edge": 0.025 },
+    "P-quality": { "dt": 0.016666666666666666, "substeps": 4, "iterations": 2, "edge": 0.025 },
+    "P-hero": { "dt": 0.016666666666666666, "substeps": 8, "iterations": 4, "edge": 0.0125 }
+  },
+  "air": {
+    "primary": "scalar_mu1_eff",
+    "rho_air": 1.2
+  },
+  "forcing": {
+    "primary": "white_uncorrelated",
+    "colour_sensitivity": {
+      "pink": { "shape": "1 / max(f, f_lo)", "f_lo": 0.05 },
+      "red": { "shape": "1 / (f^2 + f_c^2)", "f_c": 0.05 }
+    }
+  },
+  "damping": {
+    "primary": "xpbd_numerical",
+    "sensitivity": { "zeta_const": 0.0163 }
+  },
+  "camera": {
+    "name": "Canon",
+    "fs": 29.97002997002997,
+    "distance_m": 1.35255,
+    "lateral_offset_m": 0.6731
+  },
+  "camera_pg": {
+    "name": "Point Grey",
+    "fs": 60.0,
+    "distance_m": 1.2192,
+    "lateral_offset_m": -0.6731
+  },
+  "grids": {
+    "s": { "geomspace": [0.04, 1.0, 9] },
+    "w_field": { "geomspace": [0.03, 1.0, 9] },
+    "c_profile": { "geomspace": [0.005, 0.08, 7] },
+    "s_profile": { "geomspace": [0.06, 0.8, 7] }
+  }
+}

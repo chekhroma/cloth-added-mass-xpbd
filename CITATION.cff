@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or derived data, please cite the accompanying article."
+title: "A Size-Based Added-Mass Correction for Air in Real-Time Cloth Simulation"
+type: software
+license: MIT
+repository-code: "https://github.com/chekhroma/cloth-added-mass-xpbd"
+authors:
+  - family-names: Chekhmestruk
+    given-names: Roman
+    orcid: "https://orcid.org/0000-0002-5362-8796"
+    affiliation: "Vinnytsia National Technical University"
+  - family-names: Voitsekhovska
+    given-names: Olena
+    orcid: "https://orcid.org/0000-0001-8755-1574"
+    affiliation: "Vinnytsia National Technical University"
+  - family-names: Sniadovska
+    given-names: Mariia
+    orcid: "https://orcid.org/0009-0001-6396-7804"
+    affiliation: "Vinnytsia National Technical University"
